@@ -1,0 +1,24 @@
+# Backend server files
+/server/uploaded_pdfs/
+/server/chroma_store/
+/server/__pycache__/
+/server/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.*
+
+# Node (for client)
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
